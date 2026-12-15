@@ -56,3 +56,6 @@ Titanic kazasında kimlerin hayatta kaldığını ve hangi faktörlerin hayatta 
 ## 🚀 Nasıl Çalıştırılır?
 1. Google Colab'da notebook'u aç
 2. **Runtime → Run all** (tüm hücreleri sırayla çalıştırır)
+
+## 🚀 Colab'da Aç
+[![Open In Colab](https://colab.research.google.com/drive/129Z1g2ATb_aMUpo5_bddszFvlU1d1_UC?usp=sharing)]
